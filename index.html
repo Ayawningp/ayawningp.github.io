@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ashton Peng | Remote sensing and data projects</title>
+<meta name="description" content="I turn hard-to-reach data into something people can read: wildfire burn maps, Mars route planning and housing permit waits. Open for internships and research.">
+<link rel="canonical" href="https://ayawningp.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ayawningp.github.io/">
+<meta property="og:title" content="Ashton Peng | Remote sensing and data projects">
+<meta property="og:description" content="I turn hard-to-reach data into something people can read: wildfire burn maps, Mars route planning and housing permit waits. Open for internships and research.">
+<meta property="og:image" content="https://ayawningp.github.io/link-preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Satellite map of Southern California under the words: I turn hard-to-reach data into something people can read.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0d1117">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/gabarito.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="root" style="background: #0d1117; color: #ffffff; font-family: 'Gabarito', system-ui, sans-serif; font-variant-numeric: lining-nums; font-size: var(--t0); line-height: 1.5; overflow-x: clip; position: relative">
+<script>
+// The loading screen plays on a fresh visit. It is skipped on reload, on going back, on links to a section, and when motion is turned off.
+if (performance.getEntriesByType('navigation')[0].type === 'navigate' && !location.hash && !matchMedia('(prefers-reduced-motion: reduce)').matches) document.currentScript.parentElement.classList.add('loading');
+</script>
+<header id="top" class="bar">
+<a href="#top" style="font-weight: 700; font-size: var(--t0); text-decoration: none; line-height: 44px">Ashton Peng</a>
+<div style="display: flex; gap: 16px; margin-right: -8px"><a class="tb" href="mailto:ashtonyp@uci.edu">Email me</a><button type="button" class="tb" id="menu-open" aria-expanded="false">Menu</button></div>
+</header>
+<div class="loader">
+<div class="line" aria-hidden="true"></div>
+</div>
+<div class="menu" role="dialog" aria-label="Menu">
+<div class="bar"><span style="font-weight: 700; font-size: var(--t0); line-height: 44px">Ashton Peng</span><button type="button" class="tb" id="menu-close">Close</button></div>
+<nav aria-label="Main" class="menugrid"><div class="biglinks"><a href="#burnsev">BurnSev</a><a href="#mars">Mars Navigator</a><a href="#lot">Clear the Lot</a><a href="#more">Other work</a><a href="#about">About me</a></div>
+<div class="smalllinks"><a href="mailto:ashtonyp@uci.edu">ashtonyp@uci.edu</a><a href="https://www.linkedin.com/in/ashton-peng-5a1b77302/">LinkedIn</a><a href="https://github.com/Ayawningp">GitHub</a></div></nav>
+</div>
+
+<main>
+<section id="map" aria-label="Project map" style="background: #0d1117; color: #ffffff">
+<div class="mapbox read" style="position: relative">
+<div class="head">
+<h1 class="say read">I turn <span class="w-raw"><span class="nb">hard-to-reach</span> data</span> into <br class="two"><span class="w-read">something people can read.</span></h1>
+<div role="group" aria-label="Show the map as" style="display: flex; gap: 16px; width: fit-content; margin-left: -8px">
+<button type="button" class="tb" id="show-raw" aria-pressed="false">Raw data</button><button type="button" class="tb" id="show-read" aria-pressed="true">Readable</button>
+</div>
+<div class="meter"><span class="pct" aria-hidden="true">0%</span><button type="button" class="tb" id="skip">Skip</button></div>
+</div>
+<div class="pad" style="position: relative">
+<div class="frame">
+<div class="cover">
+<picture><source media="(min-width: 1180px)" srcset="img/map.jpg" width="2400" height="1442"><img src="img/map-phone.jpg" width="1100" height="1075" alt="Satellite map of Southern California. The Palisades fire area is coloured by burn severity and twelve Orange County cities are shaded by how long permits take." style="width: 100%; height: auto"></picture>
+<div class="rawlayer" aria-hidden="true" style="position: absolute; inset: 0">
+<picture><source media="(min-width: 1180px)" srcset="img/map-raw.jpg" width="1900" height="1142"><img src="img/map-raw-phone.jpg" width="1000" height="978" alt="" style="width: 100%; height: auto"></picture>
+<pre class="wide" style="position: absolute; left: 47.2%; top: 19.2%; margin: 0; padding: 0 8px; border: solid transparent; border-width: 6px 0; overflow: hidden; box-sizing: border-box; background: rgba(13,17,23,.88); color: #ffffff; font: var(--ts)/18px ui-monospace, Consolas, monospace; ">1651 1667 1509 1449
+1597 1691 1481 1478
+1594 1685 1624 1564
+1739 1818 1831 1663
+1818 1599 1856 1693</pre>
+<pre class="wide" style="position: absolute; left: 80.5%; top: 21%; width: 17%; height: 138px; margin: 0; padding: 0 8px; border: solid transparent; border-width: 6px 0; overflow: hidden; box-sizing: border-box; background: rgba(13,17,23,.88); color: #ffffff; font: var(--ts)/18px ui-monospace, Consolas, monospace; white-space: pre-wrap; word-break: break-all">ANAHEIM,Orange,2022,,458300637012916432,H88A3AB4F3B0DF253,ADU,Renter,2019-04-24,1,2019-04-24,1,2022-08-25,1,N
+ANAHEIM,Orange,2022,,213285745156356486,HE29200EB0EBDFF2D,SFD,Owner,2020-03-06,1,2020-03-06,1,2022-04-26,1,N
+ANAHEIM,Orange,2022,,825106613962444719,HD9F93FD2E5CBA868,ADU,Renter,2020-09-29,1,2020-09-29,1,2022-05-16,1,N
+ANAHEIM,Orange,2022,,344354899700218859,HF343E7562F9A2073,SFD,Owner,2017-11-29,1,2021-01-06,1,2021-07-21,1,N
+ANAHEIM,Orange,2022,,344354899700218859,H5EB0EDC3FE958E77,SFD,Owner,2017-11-29,1,2021-01-06,1,2021-07-21,1,N
+ANAHEIM,Orange,2022,,344354899700218859,H87C190A152153A08,SFD,Owner,2017-11-29,1,2021-01-06,1,2021-07-21,1,N
+ANAHEIM,Orange,2022,,880213453129989151,HDFEFF9F42BA2939B,SFA,Owner,2017-11-29,3,2021-01-07,3,2021-07-29,3,N
+ANAHEIM,Orange,2022,,238610797411358375,H77279F826D340D15,ADU,Renter,2021-02-05,1,2021-02-05,1,,0,N</pre>
+<pre class="narrow" style="position: absolute; left: 3%; top: 17.5%; margin: 0; padding: 0 8px; border: solid transparent; border-width: 6px 0; overflow: hidden; box-sizing: border-box; background: rgba(13,17,23,.88); color: #ffffff; font: var(--ts)/18px ui-monospace, Consolas, monospace; ">1651 1667 1509
+1597 1691 1481
+1594 1685 1624</pre>
+<pre class="narrow" style="position: absolute; left: 55%; top: 45%; width: 42%; height: 102px; margin: 0; padding: 0 8px; border: solid transparent; border-width: 6px 0; overflow: hidden; box-sizing: border-box; background: rgba(13,17,23,.88); color: #ffffff; font: var(--ts)/18px ui-monospace, Consolas, monospace; white-space: pre-wrap; word-break: break-all">ANAHEIM,Orange,2022,,458300637012916432,H88A3AB4F3B0DF253,ADU,Renter,2019-04-24,1,2019-04-24,1,2022-08-25,1,N
+ANAHEIM,Orange,2022,,213285745156356486,HE29200EB0EBDFF2D,SFD,Owner,2020-03-06,1,2020-03-06,1,2022-04-26,1,N
+ANAHEIM,Orange,2022,,825106613962444719,HD9F93FD2E5CBA868,ADU,Renter,2020-09-29,1,2020-09-29,1,2022-05-16,1,N
+ANAHEIM,Orange,2022,,344354899700218859,HF343E7562F9A2073,SFD,Owner,2017-11-29,1,2021-01-06,1,2021-07-21,1,N</pre>
+</div>
+<div class="wipe" aria-hidden="true" style="position: absolute; top: 0; bottom: 0; width: 4px; background: #7ff0d8"></div>
+<a class="pin wide" href="#burnsev" style="position: absolute; right: 54%; top: 21.7%; padding: 7px 13px; text-decoration: none; font-size: var(--t0); border-radius: 4px; line-height: 1.25"><strong>BurnSev</strong><br><span class="t-raw">Satellite pixels</span><span class="t-read">Burn severity</span></a>
+<a class="pin wide" href="#lot" style="position: absolute; left: 87.6%; top: 41%; padding: 7px 13px; text-decoration: none; font-size: var(--t0); border-radius: 4px; line-height: 1.25"><strong>Clear the Lot</strong><br><span class="t-raw">53,578 rows</span><span class="t-read">Permit waits</span></a>
+<a class="pin narrow" href="#burnsev" style="position: absolute; left: 0; top: 40%; padding: 11px 13px; text-decoration: none; font-size: var(--t0); border-radius: 4px; line-height: 1.25"><strong>BurnSev</strong></a>
+<a class="pin narrow" href="#lot" style="position: absolute; right: 46%; top: 73%; padding: 11px 13px; text-decoration: none; font-size: var(--t0); border-radius: 4px; line-height: 1.25"><strong>Clear the Lot</strong></a>
+</div>
+<div class="mars" style="position: absolute; inset: 0; overflow: hidden; background: #7a4a33">
+<div class="stage" style="position: absolute; left: 50%; top: 50%; aspect-ratio: 5 / 3; transform: translate(-50%, -50%)">
+<img class="crater" src="img/mars-crater.jpg" width="1800" height="1080" alt="Gale Crater on Mars from orbit, with Mount Sharp in the middle" style="position: absolute; inset: 0; width: 100%; height: 100%">
+<img class="site" src="img/mars-site.jpg" width="1800" height="1080" alt="The floor of Gale Crater beside a dark dune field" style="position: absolute; inset: 0; width: 100%; height: 100%">
+<svg class="route" viewBox="0 0 1500 900" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%"><path d="M910.5 226.3 L954.5 226.2 L949.8 229.3 L485.5 673.8" pathLength="1" fill="none" stroke="#0d1117" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/><path d="M910.5 226.3 L954.5 226.2 L949.8 229.3 L485.5 673.8" pathLength="1" fill="none" stroke="#7ff0d8" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="910.5" cy="226.3" r="9" fill="#ffffff" stroke="#0d1117" stroke-width="4"/><circle cx="952" cy="227.7" r="9" fill="#ffffff" stroke="#0d1117" stroke-width="4"/><circle cx="485.5" cy="673.8" r="9" fill="#ffffff" stroke="#0d1117" stroke-width="4"/></svg>
+<span class="stop" style="position: absolute; left: 60.70%; top: 25.14%; transform: translate(calc(-100% - 12px), -50%); padding: 3px 8px; font-size: var(--map); font-weight: 700; white-space: nowrap; text-align: center; border-radius: 4px; line-height: 1.25">Bradbury Landing</span>
+<span class="stop" style="position: absolute; left: 63.63%; top: 25.13%; transform: translate(-30%, calc(-100% - 15px)); padding: 3px 8px; font-size: var(--map); font-weight: 700; white-space: nowrap; text-align: center; border-radius: 4px; line-height: 1.25">Yellowknife Bay<br>and Rocknest</span>
+<span class="stop" style="position: absolute; left: 32.37%; top: 74.87%; transform: translate(14px, -30%); padding: 3px 8px; font-size: var(--map); font-weight: 700; white-space: nowrap; text-align: center; border-radius: 4px; line-height: 1.25">Pahrump Hills</span>
+</div>
+</div>
+</div>
+<div class="shiplayer"><button type="button" class="ship w-ship" aria-disabled="false" aria-label="Mars Navigator, NASA Space Apps hackathon project. Launch to Mars" style="position: absolute; z-index: 5; left: 67.8%; top: 14.4%; transform: translate(-27.0px, -81px); align-items: flex-start; gap: 8px; border: 0; margin: 0; padding: 0; background: none; font: inherit; font-size: var(--t0); text-align: left; white-space: nowrap; cursor: pointer"><svg class="rocket" viewBox="0 0 64 96" width="54" height="81" aria-hidden="true" style="flex: none; display: block; filter: drop-shadow(0 2px 5px rgba(0,0,0,.6))"><path d="M24 66 Q22 82 32 95 Q42 82 40 66Z" fill="#fdae61"/><path d="M28 66 Q27 77 32 86 Q37 77 36 66Z" fill="#fee391"/><path d="M18 40 L5 57 V72 L20 63Z M46 40 L59 57 V72 L44 63Z" fill="#e5542a" stroke="#0d1117" stroke-width="2" stroke-linejoin="round"/><path d="M32 2 C45 14 49 32 46 52 L43 66 H21 L18 52 C15 32 19 14 32 2Z" fill="#ffffff" stroke="#0d1117" stroke-width="2" stroke-linejoin="round"/><path d="M32 2 C38.500 8 42.500 15 44.800 23 H19.200 C21.500 15 25.500 8 32 2Z" fill="#e5542a" stroke="#0d1117" stroke-width="2" stroke-linejoin="round"/><circle cx="32" cy="37" r="7" fill="#8ec5ee" stroke="#0d1117" stroke-width="3"/><path d="M32 52 V68" stroke="#0d1117" stroke-width="3" stroke-linecap="round"/></svg><span class="shiplabel" style="border-radius: 4px; line-height: 1.25; padding: 7px 13px"><strong>Mars Navigator</strong><br><strong class="u">Launch to Mars</strong></span></button>
+<button type="button" class="ship n-ship" aria-disabled="false" aria-label="Mars Navigator, Space Apps hackathon. Launch to Mars" style="position: absolute; z-index: 5; left: 46.5%; top: 13.6%; transform: translate(-16.0px, -48px); align-items: flex-start; gap: 4px; border: 0; margin: 0; padding: 0; background: none; font: inherit; font-size: var(--t0); text-align: left; white-space: nowrap; cursor: pointer"><svg class="rocket" viewBox="0 0 64 96" width="32" height="48" aria-hidden="true" style="flex: none; display: block; filter: drop-shadow(0 2px 5px rgba(0,0,0,.6))"><path d="M24 66 Q22 82 32 95 Q42 82 40 66Z" fill="#fdae61"/><path d="M28 66 Q27 77 32 86 Q37 77 36 66Z" fill="#fee391"/><path d="M18 40 L5 57 V72 L20 63Z M46 40 L59 57 V72 L44 63Z" fill="#e5542a" stroke="#0d1117" stroke-width="2" stroke-linejoin="round"/><path d="M32 2 C45 14 49 32 46 52 L43 66 H21 L18 52 C15 32 19 14 32 2Z" fill="#ffffff" stroke="#0d1117" stroke-width="2" stroke-linejoin="round"/><path d="M32 2 C38.500 8 42.500 15 44.800 23 H19.200 C21.500 15 25.500 8 32 2Z" fill="#e5542a" stroke="#0d1117" stroke-width="2" stroke-linejoin="round"/><circle cx="32" cy="37" r="7" fill="#8ec5ee" stroke="#0d1117" stroke-width="3"/><path d="M32 52 V68" stroke="#0d1117" stroke-width="3" stroke-linecap="round"/></svg><span class="shiplabel" style="border-radius: 4px; line-height: 1.25; padding: 7px 8px"><strong>Mars Navigator</strong><br><strong class="u">Launch to Mars</strong></span></button>
+</div>
+</div>
+<div class="card" style="background: #0d1117; color: #ffffff; box-sizing: border-box">
+<div aria-live="polite"><h2 style="margin: 0; font-size: var(--t1); line-height: 1.2">Gale Crater, Mars</h2><p style="margin: 6px 0 12px; font-size: var(--t0); line-height: 1.4">About 150 km across.</p></div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 20px"><button type="button" class="tb" id="mars-back">Back to California</button><a id="mars-more" href="#mars" style="line-height: 44px; font-weight: 700; color: #fee391">See how it works</a></div>
+</div>
+</div>
+</section>
+<section id="burnsev" class="proj" aria-labelledby="h-burn">
+<div class="media slide" style="--at: 45%"><img src="img/burnsev-before.jpg" width="1600" height="1032" loading="lazy" alt="Satellite photo of the Santa Monica Mountains after the Palisades fire"><img class="sev" src="img/burnsev-severity.jpg" width="1600" height="1032" loading="lazy" alt="The same hills colored by burn severity, mostly orange and dark red">
+<div class="handle" aria-hidden="true"><span></span></div>
+<span class="tag" style="left: clamp(24px,5vw,96px)">Satellite photo</span><span class="tag" style="right: clamp(24px,5vw,96px)">Low <i data-chart aria-hidden="true"></i> High</span>
+<input id="reveal" type="range" min="0" max="100" value="45" aria-label="Slide between the satellite photo and the burn severity map"></div>
+<div class="cap"><div><h2 id="h-burn">BurnSev</h2><p class="one">Shows how badly a wildfire burned each hillside.</p></div><div><p class="role">I built it, with scaffolding from Claude</p><p class="go"><a href="https://github.com/Ayawningp/burnsev">Code</a><a href="https://github.com/Ayawningp/burnsev/blob/main/notebooks/demo.ipynb">Walkthrough</a></p></div></div>
+<details><summary>How it works</summary><div class="more">
+<p style="margin: 0; max-width: 36em">BurnSev finds Sentinel-2 images from before and after a wildfire, reads only the parts it needs from the cloud, and returns a severity map, a table of burned area and a record of exactly how they were made.</p>
+<div style="display: flex; flex-direction: column; gap: 12px">
+<h3 class="sub">61% of the Palisades fire area burned at moderate-high or high severity</h3>
+<div data-chart aria-hidden="true" style="display: flex; height: 72px; gap: 2px; background: #ffffff; border: 2px solid #ffffff">
+<div style="flex: 6.1 1 0; background: #a6bf9a"></div>
+<div style="flex: 11.1 1 0; background: #fee391"></div>
+<div style="flex: 15.8 1 0; background: #fdae61"></div>
+<div style="flex: 31.2 1 0; background: #e5542a"></div>
+<div style="flex: 29.4 1 0; background: #7f0000"></div>
+<div style="flex: 6.5 1 0; background: #c9cfcd"></div>
+</div>
+<dl style="margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 16px 20px">
+<div style="display: flex; flex-direction: column">
+<dt style="display: flex; align-items: center; gap: 8px; font-size: var(--t0)"><span aria-hidden="true" style="width: 14px; height: 14px; flex: none; background: #a6bf9a; border: 1px solid #ffffff"></span>Unburned or regrowth</dt>
+<dd style="margin: 0; font-size: var(--t1); font-weight: 700; line-height: 1.25">6.1%</dd>
+<dd style="margin: 0; font-size: var(--t0); color: #9198a1">585 hectares</dd>
+</div>
+<div style="display: flex; flex-direction: column">
+<dt style="display: flex; align-items: center; gap: 8px; font-size: var(--t0)"><span aria-hidden="true" style="width: 14px; height: 14px; flex: none; background: #fee391; border: 1px solid #ffffff"></span>Low</dt>
+<dd style="margin: 0; font-size: var(--t1); font-weight: 700; line-height: 1.25">11.1%</dd>
+<dd style="margin: 0; font-size: var(--t0); color: #9198a1">1,066 hectares</dd>
+</div>
+<div style="display: flex; flex-direction: column">
+<dt style="display: flex; align-items: center; gap: 8px; font-size: var(--t0)"><span aria-hidden="true" style="width: 14px; height: 14px; flex: none; background: #fdae61; border: 1px solid #ffffff"></span>Moderate-low</dt>
+<dd style="margin: 0; font-size: var(--t1); font-weight: 700; line-height: 1.25">15.8%</dd>
+<dd style="margin: 0; font-size: var(--t0); color: #9198a1">1,513 hectares</dd>
+</div>
+<div style="display: flex; flex-direction: column">
+<dt style="display: flex; align-items: center; gap: 8px; font-size: var(--t0)"><span aria-hidden="true" style="width: 14px; height: 14px; flex: none; background: #e5542a; border: 1px solid #ffffff"></span>Moderate-high</dt>
+<dd style="margin: 0; font-size: var(--t1); font-weight: 700; line-height: 1.25">31.2%</dd>
+<dd style="margin: 0; font-size: var(--t0); color: #9198a1">2,997 hectares</dd>
+</div>
+<div style="display: flex; flex-direction: column">
+<dt style="display: flex; align-items: center; gap: 8px; font-size: var(--t0)"><span aria-hidden="true" style="width: 14px; height: 14px; flex: none; background: #7f0000; border: 1px solid #ffffff"></span>High</dt>
+<dd style="margin: 0; font-size: var(--t1); font-weight: 700; line-height: 1.25">29.4%</dd>
+<dd style="margin: 0; font-size: var(--t0); color: #9198a1">2,821 hectares</dd>
+</div>
+<div style="display: flex; flex-direction: column">
+<dt style="display: flex; align-items: center; gap: 8px; font-size: var(--t0)"><span aria-hidden="true" style="width: 14px; height: 14px; flex: none; background: #c9cfcd; border: 1px solid #ffffff"></span>Not measured</dt>
+<dd style="margin: 0; font-size: var(--t1); font-weight: 700; line-height: 1.25">6.5%</dd>
+<dd style="margin: 0; font-size: var(--t0); color: #9198a1">625 hectares</dd>
+</div>
+</dl>
+</div>
+
+<div class="facts">
+<div><h3 class="sub gap">One command runs every step</h3><p style="margin: 0">BurnSev is a Python package and command-line tool. It searches a public image catalogue, masks cloud and shadow, lines the images up on one grid, then measures the change in vegetation.</p></div>
+<div><h3 class="sub gap">Over 600 tests, plus a check against the official burn map</h3><p style="margin: 0">The tests run without a network connection. My map and the official soil burn severity map rank the same slopes as worse.</p></div>
+<div><h3 class="sub gap">It ranks burned hillsides, not damaged buildings</h3><p style="margin: 0">The index I used was designed for vegetation. Its "high" class is also much larger than the official one, so read it as a ranking.</p></div>
+</div>
+</div></details>
+</section>
+
+<section id="mars" class="proj" aria-labelledby="h-mars">
+<div class="media slide ground" style="--at: 50%"><img src="img/mars-route.jpg" width="2016" height="1320" loading="lazy" alt="Gale Crater in Mars Navigator with a planned 6.9 kilometre, 52 minute route"><img class="heat" src="img/mars-heat.jpg" width="2016" height="1320" loading="lazy" alt="The same ground colored by temperature, with hazard zones outlined">
+<div class="handle" aria-hidden="true"><span></span></div>
+<span class="tag" style="left: clamp(24px,5vw,96px)">Planned route</span><span class="tag" style="right: clamp(24px,5vw,96px)">Cold <i aria-hidden="true"></i> Hot</span>
+<input type="range" min="0" max="100" value="50" aria-label="Slide between the planned route and the ground temperature map"></div>
+<div class="cap"><div><h2 id="h-mars">Mars Navigator</h2><p class="one">Driving directions for a crew on Mars.</p></div><div><p class="role">Data engineer on a team of four, NASA Space Apps 2026 hackathon</p><p class="go"><a href="https://plehndm.github.io/NASA-Space-Apps-Phobos/">Live map</a><a href="https://youtu.be/MpiWPI1M4P8">Video</a><a href="https://github.com/Plehndm/NASA-Space-Apps-Phobos">Code</a></p></div></div>
+<details><summary>How it works</summary><div class="more">
+<p style="margin: 0; max-width: 36em">Orbital images, terrain models and rover weather readings come in separate formats that few people can open. Our team of four put them on one map that plans routes around steep ground and other hazards.</p>
+<div class="facts">
+<div><h3 class="sub gap">I turned raw NASA files into map layers</h3><p style="margin: 0">I owned the data pipeline from raw NASA files to app-ready map layers, and built the soil heat model behind the temperature maps, corrected with Curiosity's own readings.</p></div>
+<div><h3 class="sub gap">Crews can pick the direct route or a safer one</h3><p style="margin: 0">Drive times account for the slope, and temperature maps cover the Martian day in five seasons.</p></div>
+<div><h3 class="sub gap">Ground temperature was off by about 5 kelvin</h3><p style="margin: 0">That is where the rover drove, and it was no clear gain over a seasonal average. Elsewhere in the crater there is nothing to check it against.</p></div>
+</div>
+<p style="margin: 0; font-size: var(--t0); color: #9198a1">Imagery: NASA/JPL-Caltech/MSSS. Temperature model: Team Phobos. The rocketship near the Jet Propulsion Laboratory is a nod to Mars exploration. This was a hackathon project, not work for JPL.</p>
+</div></details>
+</section>
+
+<section id="lot" class="proj split" aria-labelledby="h-lot">
+<div class="media"><div style="position: relative"><img src="img/orange-county.jpg" width="1100" height="1261" loading="lazy" alt="Orange County cities shaded by median months from approval to permit. Anaheim and Costa Mesa are palest, Westminster darkest. The chart gives every value." style="display: block; width: 100%; height: auto">
+<span aria-hidden="true" class="num on-pale" style="left: 37%; top: 20%">15.8</span>
+<span aria-hidden="true" class="num" style="left: 26.3%; top: 16.7%">7.4</span>
+<span aria-hidden="true" class="num on-pale" style="left: 39.4%; top: 46.5%">14.5</span>
+<span aria-hidden="true" class="num" style="left: 21.3%; top: 21.8%">3.8</span>
+<span aria-hidden="true" class="num on-pale" style="left: 73%; top: 76.5%">10.2</span>
+<span aria-hidden="true" class="num" style="left: 39.5%; top: 12%">3.8</span>
+<span aria-hidden="true" class="num on-pale" style="left: 60.5%; top: 63.5%">8.1</span>
+<span aria-hidden="true" class="num" style="left: 54%; top: 23.9%">5.1</span>
+<span aria-hidden="true" class="num" style="left: 47.8%; top: 11.8%">4.6</span>
+<span aria-hidden="true" class="num on-pale" style="left: 86.5%; top: 80.5%">8.6</span>
+<span aria-hidden="true" class="num" style="left: 27.1%; top: 33.3%">3.1</span>
+<span aria-hidden="true" class="num" style="left: 62%; top: 11.5%">6.6</span></div></div>
+<div class="side"><div class="cap"><div><h2 id="h-lot">Clear the Lot</h2><p class="one">How long an approved home waits for its permit.</p></div><div class="waits"><p><b>3</b> months in Westminster</p><p><b>16</b> months in Anaheim</p></div><div><p class="role">Top 10 finalist among 150+ participants.<br>Built with Claude in a team of two</p><p class="go"><a href="https://github.com/Ayawningp/clear-the-lot">Code</a></p></div></div>
+</div>
+<details><summary>How it works</summary><div class="more">
+<p style="margin: 0; max-width: 36em">Nonprofits building affordable homes have no realistic timeline to plan around. California publishes the dates, but scattered across yearly reports. Clear the Lot joins them into one history per project and shows the wait in each Orange County city.</p>
+<div style="display: flex; flex-direction: column; gap: 28px">
+<div style="display: flex; flex-direction: column; gap: 10px">
+<h3 class="sub">The state's file</h3>
+<pre tabindex="0" aria-label="Sample rows from the state's file" style="margin: 0; border: 1px solid #9198a1; color: #ffffff; padding: 20px; overflow-x: auto; font: var(--ts)/24px ui-monospace, Consolas, monospace">JURIS_NAME,YEAR,UNIT_CAT,TENURE,
+  ENT_APPROVE_DT1,BP_ISSUE_DT1
+LAGUNA BEACH,2022,ADU,Renter,
+  2022-09-16,2022-12-13
+LAGUNA BEACH,2022,ADU,Renter,
+  2022-03-31,2022-12-15
+LAGUNA BEACH,2022,ADU,Renter,
+  2022-08-18,2022-08-23
+LAGUNA BEACH,2022,ADU,Renter,
+  2021-09-12,2022-12-13</pre>
+<p style="margin: 0; font-size: var(--t0)">Four of the 53,578 Orange County rows, with most columns left out.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<h3 class="sub">What it says: median months from approval to permit</h3>
+<div style="display: flex; flex-direction: column; gap: 5px">
+<div class="city"><span>Westminster</span><span aria-hidden="true" class="bar-fill" style="width: 19.6%; background: rgb(123,79,192)"></span><span class="months">3.1</span></div>
+<div class="city"><span>Fullerton</span><span aria-hidden="true" class="bar-fill" style="width: 24.1%; background: rgb(130,87,195)"></span><span class="months">3.8</span></div>
+<div class="city"><span>Cypress</span><span aria-hidden="true" class="bar-fill" style="width: 24.1%; background: rgb(130,87,195)"></span><span class="months">3.8</span></div>
+<div class="city"><span>Placentia</span><span aria-hidden="true" class="bar-fill" style="width: 29.1%; background: rgb(139,96,198)"></span><span class="months">4.6</span></div>
+<div class="city"><span>Orange</span><span aria-hidden="true" class="bar-fill" style="width: 32.3%; background: rgb(144,102,201)"></span><span class="months">5.1</span></div>
+<div class="city"><span>Yorba Linda</span><span aria-hidden="true" class="bar-fill" style="width: 41.8%; background: rgb(159,120,207)"></span><span class="months">6.6</span></div>
+<div class="city"><span>Buena Park</span><span aria-hidden="true" class="bar-fill" style="width: 46.8%; background: rgb(168,129,210)"></span><span class="months">7.4</span></div>
+<div class="city"><span>Laguna Beach</span><span aria-hidden="true" class="bar-fill" style="width: 51.3%; background: rgb(175,137,213)"></span><span class="months">8.1</span></div>
+<div class="city"><span>San Clemente</span><span aria-hidden="true" class="bar-fill" style="width: 54.4%; background: rgb(180,143,215)"></span><span class="months">8.6</span></div>
+<div class="city"><span>Dana Point</span><span aria-hidden="true" class="bar-fill" style="width: 64.6%; background: rgb(197,161,222)"></span><span class="months">10.2</span></div>
+<div class="city"><span>Costa Mesa</span><span aria-hidden="true" class="bar-fill" style="width: 91.8%; background: rgb(241,211,240)"></span><span class="months">14.5</span></div>
+<div class="city"><span>Anaheim</span><span aria-hidden="true" class="bar-fill" style="width: 100.0%; background: rgb(255,226,246)"></span><span class="months">15.8</span></div>
+</div>
+<p style="margin: 0; font-size: var(--t0)">Owner-occupied homes and accessory units, 2018 to 2025. The other 22 jurisdictions are left out: 2 report near-zero waits, and the rest have too few usable records.</p>
+</div>
+</div>
+<div class="facts">
+<div><h3 class="sub gap">Top 10 finalist among 150+ participants</h3><p style="margin: 0">Two of us built the prototype in four hours at the UCI × SoCal Affordable Housing Impact Lab.</p></div>
+<div><h3 class="sub gap">64 of 92 Laguna Beach permits matched the city's own dates</h3><p style="margin: 0">I compared the state's dates with city permit portals. The 92 are the permits I could find there.</p></div>
+<div><h3 class="sub gap">It shows how long, not who caused the delay</h3><p style="margin: 0">The state's dates can't separate the city from the builder. Only about a third of projects link across report years, so some medians rest on few records.</p></div>
+</div>
+</div></details>
+</section>
+
+<section id="more" class="plain" aria-labelledby="h-more"><h2 id="h-more">Other work</h2>
+<div class="rows">
+<a href="https://github.com/Ayawningp/learing-machinelearning/tree/main/EVPurchase"><strong>Predicting EV purchases</strong><span>Top third of 1,500 on Kaggle</span></a>
+<a href="https://github.com/Ayawningp/learing-machinelearning/tree/main/kaggleS6E12"><strong>Predicting employee attrition</strong><span>0.8388 ROC AUC, blended with shared models</span></a>
+<a href="https://github.com/Plehndm/NASA-Space-Apps-Phobos/tree/main/MarsDataPipline"><strong>Mars terrain pipeline</strong><span>NASA terrain models to slope maps</span></a>
+</div>
+</section>
+
+<section id="about" class="plain" aria-labelledby="h-about"><h2 id="h-about">About me</h2>
+<div><p style="margin: 0">I study applied mathematics at UC Irvine, graduating June 2029.</p><p style="margin: 6px 0 0">Open for remote sensing/data internships and research opportunities.</p><ul class="tags"><li>Python</li><li>SQL</li><li>GDAL</li><li>xarray</li><li>pandas</li><li>scikit-learn</li></ul></div>
+<details><summary>Skills and coursework</summary><div class="more">
+<dl style="margin: 0; display: flex; flex-direction: column; gap: 18px">
+<div><dt style="font-weight: 700; font-size: var(--t0)">Satellite and map data</dt><dd style="margin: 0">GDAL, rasterio, xarray, geoprocessing, spatial statistics, satellite image processing</dd></div>
+<div><dt style="font-weight: 700; font-size: var(--t0)">Data engineering</dt><dd style="margin: 0">Python, SQL (BigQuery), ETL pipelines, automated testing</dd></div>
+<div><dt style="font-weight: 700; font-size: var(--t0)">Analysis</dt><dd style="margin: 0">pandas, NumPy, MATLAB, Excel, data cleaning, exploratory analysis, visualization</dd></div>
+<div><dt style="font-weight: 700; font-size: var(--t0)">Machine learning</dt><dd style="margin: 0">scikit-learn, classification, model tuning and evaluation</dd></div>
+</dl>
+<p style="margin: 0">Coursework: machine learning, statistics, real analysis, numerical analysis, linear algebra, differential equations and multivariable calculus. GPA 3.5.</p>
+</div></details>
+</section>
+</main>
+
+<footer id="contact" class="plain"><h2>Have data people struggle to use?</h2>
+<p class="go"><a href="mailto:ashtonyp@uci.edu">ashtonyp@uci.edu</a><a href="https://www.linkedin.com/in/ashton-peng-5a1b77302/">LinkedIn</a><a href="https://github.com/Ayawningp">GitHub</a></p>
+<details><summary>Image credits</summary><div class="more"><p style="margin: 0">Satellite images contain modified Copernicus Sentinel data 2024 and 2025. The ocean is recolored to match the page. Mars images, tinted: NASA/JPL-Caltech/USGS and NASA/JPL-Caltech/ASU. City limits: © OpenStreetMap contributors, Overture Maps Foundation.</p></div></details>
+</footer>
+</div>
+<script src="script.js" onerror="document.querySelector('.root').classList.remove('loading')"></script>
+</body>
+</html>
